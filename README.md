@@ -119,17 +119,12 @@ Soy **desarrollador web autodidacta** con más de un año construyendo proyectos
 ---
  
 ## 📊 Actividad
- 
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TheSharkFullCode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheSharkFullCode&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/TheSharkFullCode?label=Seguidores&style=for-the-badge&logo=github&color=38BDF8&labelColor=0F172A" />
+  <img src="https://komarev.com/ghpvc/?username=TheSharkFullCode&label=Visitas%20al%20perfil&style=for-the-badge&color=38BDF8" />
+  <img src="https://img.shields.io/badge/Proyectos_p%C3%BAblicos-+60-38BDF8?style=for-the-badge&logo=github&labelColor=0F172A" />
 </p>
- 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheSharkFullCode&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
- 
----
  
 ## 📫 Contacto
  
