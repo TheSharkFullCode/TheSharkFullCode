@@ -5,14 +5,27 @@
 <p align="center">
   📍 Madrid &nbsp;·&nbsp; 🎓 Técnico en Sistemas Microinformáticos y Redes &nbsp;·&nbsp; 🟢 <b>Busco mi primer puesto como desarrollador</b>
 </p>
-
 ## 👋 Hola, soy Oscar
-
-Desarrollador web **autodidacta**. Me gusta crear webs que ayudan a **aprender**: cuando estudio algo, lo convierto en una aplicación con teoría corta, ejercicios y progreso.
-
+ 
+Desarrollador web **autodidacta**, de Madrid. Me gusta crear webs que ayudan a **aprender**: cuando estudio algo, lo convierto en una aplicación con teoría corta, ejercicios y progreso.
+ 
+Siempre quise ser programador, pero durante años pensé que era demasiado difícil para mí. En 2023 subí aquí mis primeros ejercicios de HTML y JavaScript, y desde entonces sigo aprendiendo mientras trabajo.
+ 
 Trabajo sobre todo con **React**, y uso **Supabase** para el login y los datos. Mi siguiente paso es el Grado Superior en **DAW**.
-
+ 
+### 💡 Cómo trabajo
+ 
+- 🎯 **Parto de un problema real.** Hice Memoria Maestra para medir mis horas de estudio, y la academia de almacén para preparar mi propio curso.
+- 🧱 **Primero las bases.** Asiento bien JavaScript y React antes de saltar a lo siguiente.
+- 📖 **Documento lo que hago.** Mis proyectos llevan un README que explica qué son y cómo están hechos.
+- 🔁 **Termino y mejoro.** Publico, uso mis propias webs y corrijo lo que falla.
+ 
+### 🔎 Qué busco
+ 
+Mi **primer puesto como desarrollador** web junior, en un equipo donde pueda aportar desde el principio y seguir creciendo. Mi base es técnica: soy **Técnico en Sistemas Microinformáticos y Redes**.
+ 
 ## 🚀 Proyectos
+
 
 <table>
   <tr>
