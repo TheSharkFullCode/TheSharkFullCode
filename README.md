@@ -5,6 +5,7 @@
 <p align="center">
   📍 Madrid &nbsp;·&nbsp; 🎓 Técnico en Sistemas Microinformáticos y Redes &nbsp;·&nbsp; 🟢 <b>Busco mi primer puesto como desarrollador</b>
 </p>
+
 ## 👋 Hola, soy Oscar
  
 Desarrollador web **autodidacta**, de Madrid. Me gusta crear webs que ayudan a **aprender**: cuando estudio algo, lo convierto en una aplicación con teoría corta, ejercicios y progreso.
